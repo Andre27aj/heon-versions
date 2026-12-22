@@ -1,0 +1,28 @@
+name: Bug
+description: Quelque chose ne marche pas · Something doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Que s'est-il passé ? · What happened?
+      description: Ce que tu as fait, ce que tu attendais, ce qui s'est passé. · What you did, what you expected, what happened.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de Héon · Héon version
+      placeholder: "1.0.61 (Réglages › Général · Settings › General)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Version de macOS · macOS version
+      placeholder: "15.2"
+  - type: textarea
+    id: more
+    attributes:
+      label: Autre chose ? · Anything else?
+      description: Capture d'écran, site concerné, est-ce que ça arrive aussi dans Safari ? · Screenshot, site, does it also happen in Safari?

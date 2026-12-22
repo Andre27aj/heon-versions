@@ -100,50 +100,18 @@ C’est tout : ensuite, Héon se met à jour **tout seul**. Quand une version so
 ## 🧰 Tout ce qu’il sait faire
 
 <details open>
-<summary><b>🆕 Nouveau (1.0.9 → 1.0.40)</b></summary>
+<summary><b>🆕 Nouveau (1.0.41 → 1.0.61)</b></summary>
 
-- **Masquer un élément pour de bon** (⇧⌘H) : clique sur un pop-up, une bannière ou une barre inutile, il disparaît sur ce site, aussi aux prochaines visites.
-- **Rechercher dans tous les onglets** (⌥⌘F, ou ⌘T puis « / ») : un mot, et la liste des onglets qui le contiennent, avec un extrait.
-- **Lecteur PDF** : miniatures, recherche, surlignage, soulignement, notes ; tes annotations sont gardées.
-- **Rapports de plantage** : quand une page plante, copie le rapport ou signale-le sur GitHub (rien n’est envoyé sans toi).
-- **⌃Tab plus rapide et plus sobre** : seulement les onglets ouverts depuis le lancement ; celui où tu t’arrêtes est préparé d’avance, et tes 3 derniers restent prêts. Au lancement, plus aucune page ne se charge toute seule. Passage d’un onglet à l’autre en fondu, avec le dernier aperçu pendant le réveil (1.0.20).
-- **Plein écran vidéo dans son propre bureau** : la fenêtre de Héon se masque pendant le plein écran, ⌘Tab ramène sur la vidéo (1.0.20).
-- **⌫ ne fait plus quitter les jeux** (Tusmo, Wordle…) : hors d’un champ de texte, la touche ne revient plus à la page précédente, comme dans Safari (1.0.21).
-- **« Effacer les données du site » plus radical** : chaque cookie du site est supprimé, même un vieux jeton en double qui bloquait le site, y compris ceux repris de l’ancienne version (1.0.22–1.0.23).
-- **Groupes d’onglets** : sélectionne plusieurs onglets (⌘ clic / ⇧ clic) → barre d’actions, glisser d’un coup, et **« Mettre de côté »** : le groupe quitte la sidebar et se rouvre d’un clic depuis « Mis de côté » (synchronisé entre tes Mac) (1.0.24).
-- **Lecteur PDF amélioré** : rotation des pages, compteur de pages, ajuster à la largeur ; ⌘S et « Télécharger » donnent le vrai fichier PDF avec tes annotations ; zoom au pincement dans les deux sens et ⌘+ / ⌘− / ⌘0 sur le PDF (1.0.25–1.0.26).
-- **IA locale plus fiable** : « Demander à l’IA » répond avec les modèles qui réfléchissent (qwen3…), et le panneau se ferme (✕ ou Échap). **Plein écran vidéo** : un seul Échap pour en sortir (1.0.27).
-- **L’IA dans un onglet** : « Demander à l’IA » ouvre un onglet Héon IA, la réponse s’écrit au fil de l’eau et la conversation continue ; **Peek et Little Héon** prennent le style de Héon (1.0.28).
-- **Notifications des sites** (Gmail, Messenger…) dans macOS, **profils séparés** (Héon › Profil), **restauration après un plantage** et **aperçu avant impression** (⌘P) (1.0.29).
-- **⌘T calcule et convertit** (`15% de 240`, `3 km en miles`, `120 USD en EUR`, `14h Tokyo en heure de Paris`), **notes par espace**, et **remplir un formulaire avec l’IA** à partir d’un texte (⌥⌘I) (1.0.30).
-- **Expliquer / traduire la sélection** dans une bulle sur la page, et bouton **Image dans l’image** sur toutes les vidéos (1.0.31).
-- **La vidéo continue quand tu changes d’onglet** : image dans l’image automatique (même sur les sites qui la bloquent) ou **mini-lecteur dans la barre latérale** (1.0.32).
-- **Corrigé** : les vidéos qui chargeaient sans fin dans un onglet préparé à l’avance, après un rechargement (1.0.33).
-- **Corrigé** : un clic n’ouvre plus deux onglets ; ⌘+clic ouvre bien en arrière-plan (YouTube, applis web) ; ⌃Tab ne propose plus les onglets fermés ; plus de roue de chargement au survol d’un onglet (1.0.34).
-- **Corrigé** : ⌘W dans une fenêtre sans onglet ferme la fenêtre, et agit toujours sur la fenêtre au premier plan (1.0.35).
-- **Aperçu des liens** : garde ⇧ appuyé sur un lien pour voir un résumé de la page sans l’ouvrir (1.0.36).
-- **Cherche pour moi** : dans ⌘T, ⌥↩ lance une recherche ; Héon lit plusieurs sites et répond en citant ses sources (1.0.36).
-- **Titres courts** et **mémoire** : l’IA raccourcit les titres d’onglets à rallonge et se souvient de ce que tu lui demandes de retenir (liste effaçable dans Réglages › IA) (1.0.36).
-- **Mots de passe** dans les Réglages, avec ajout et modification à la main ; plus d’adresse proposée sur un champ e-mail seul (1.0.36).
-- **Contrôle de sécurité des mots de passe** : Héon repère ceux qui ont fuité sur Internet (Have I Been Pwned, sans jamais envoyer le mot de passe), réutilisés ou trop simples, et prévient (1.0.37).
-- **Traduction de page par l'IA** (⌥⌘T) : les textes sont traduits sur place, la mise en page reste, bouton « Original » ; **intros et génériques YouTube** sautés ; **Boost rapide** : couleurs et police d'un site en un clic (1.0.38).
-- **Personnalisation** (Réglages › Apparence) : contour de la page sélectionnée (style, couleur, épaisseur), icône du Dock, grain, arrondi et marges des pages, sidebar à droite ou compacte, taille et police de l'interface, thème de nuit, galerie de thèmes partageables, page « nouvel onglet » avec heure et raccourcis (1.0.39) ; un raccourci va sur le favori ou l'onglet déjà ouvert (1.0.40).
-- **⌘T plus clair** : moins de suggestions, les sites visités récemment en premier, et « Demander à l’IA » juste sous le premier choix (**⌘↩** pour y aller directement). Les menus sont rangés comme dans Safari et Chrome.
-- **IA sur ton Mac par défaut** : gratuite, sans compte, rien ne sort du Mac (Ollama ou LM Studio). Au choix aussi : ton compte **OpenRouter** (Claude, Gemini, GPT, sans clé à coller). Idées reprises de [Search](https://github.com/driceroland/Search) (MIT).
-- **IA avec ton abonnement ChatGPT** : dans Réglages › IA, choisis « Codex » — Héon passe par Codex, l’outil officiel d’OpenAI, et consomme ton abonnement au lieu d’une clé API.
-- **Split view plus simple** : glisse un onglet sur un autre dans la barre latérale pour les ouvrir côte à côte, et règle la largeur en tirant la séparation (curseur ⟺).
-- **Réglages redessinés** dans le style de Héon : navigation à gauche, couleurs de l’espace, interrupteurs.
-- **YouTube** : **SponsorBlock** intégré (les passages sponsorisés sont sautés, bouton « Revoir »), **Return YouTube Dislike** (le nombre de « je n’aime pas » revient) et **DeArrow** (titres et miniatures sans putaclic). Rien à installer.
-- **Correcteur LanguageTool** dans les champs de texte : une pastille indique les fautes, un clic propose les corrections (texte envoyé à languagetool.org, jamais en navigation privée ni dans les mots de passe ; désactivable).
-- **Adresses et cartes bancaires** remplies automatiquement dans les formulaires (livraison, paiement). Le numéro de carte est chiffré sur ton Mac, **Touch ID** est demandé à chaque fois, seulement sur les sites en HTTPS ; le cryptogramme n’est jamais enregistré.
-- **Liste de lecture** (⇧⌘D) avec une **copie lisible hors ligne** ; retrouvée dans la Bibliothèque (⌥⌘Y).
-- **Enregistrer la page** (⇧⌘S) en PDF (pages ou une seule longue page), image PNG, archive web, HTML ou texte.
-- **Ouvrir un fichier** du Mac (⇧⌘O) : PDF, HTML, images, vidéos…
-- **Vidéos .mov sur Google Drive** lues directement (iPhone, HEVC, ProRes), même quand Drive affiche « traitement en cours ».
-- **⇧⌘T** rouvre aussi les onglets fermés avant un redémarrage, les onglets épinglés et les onglets archivés.
-- **Ouvrir la page dans** Safari, Chrome… ; **QR code** de la page pour l’iPhone ; **note** par site ; **toujours couper le son** d’un site ; **⌃M** coupe le son de l’onglet.
-- Recherche : **⌘G / ⇧⌘G** résultat suivant / précédent, **⌘E** chercher la sélection ; **⌘T « @ »** ne cherche que dans les onglets ouverts.
-- **⌥⌘U** code source, **⌘.** arrêter le chargement, **⇧⌘] / ⇧⌘[** onglet suivant / précédent, **dupliquer l’onglet**, correcteur d’**orthographe** et lecture **à voix haute**.
+- **⌘T va sur l’onglet déjà ouvert** au lieu d’en ouvrir un deuxième, aussi pour un simple domaine (`youtube.com`) (1.0.60).
+- **Copier le lien sans pistage** (⇧⌘C) et **« Fermer les onglets de ce site »** dans le clic droit d’un onglet (1.0.61).
+- **Caméra au choix** pour les sites (Réglages › Général › Caméra), au lieu de la première de la liste (1.0.58–1.0.59).
+- **Clic droit mieux rangé** et **⌘+clic plus fiable** sur les cartes, boutons et applis web (1.0.54) ; boutons latéraux de la souris pour page précédente / suivante (1.0.52).
+- **Mémoire maîtrisée** : un onglet caché très gourmand s’endort, et un gestionnaire de tâches (⇧⎋) montre ce que prend chaque page (1.0.52). Mise à jour des listes du bloqueur bien plus légère (1.0.51).
+- **Son par site** (jusqu’à 400 %, voix plus claire, basses), **onglets de pub bloqués**, **Temps d’écran** par site avec limites, adresses e-mail privées **@duck.com** (1.0.43).
+- **Image dans l’image** de nouveau partout (1.0.42) ; plein écran qui garde les sous-titres des lecteurs vidéo (1.0.48).
+- **Jeux à la souris** : le verrouillage du pointeur est accordé (Échap le rend) (1.0.57).
+
+Le détail de chaque version, depuis la toute première, est dans le **[journal des versions](CHANGELOG.md)**.
 
 </details>
 
@@ -190,6 +158,7 @@ C’est tout : ensuite, Héon se met à jour **tout seul**. Quand une version so
 - **YouTube** sans miniatures ni Shorts (optionnel), **traduction** de page (⌥⌘T), lecteur **PDF**, **impression**, **enregistrement** de la page (⇧⌘S).
 - **Google Drive** : les vidéos .mov se lisent directement, sans attendre Drive.
 - **YouTube** : SponsorBlock, Return YouTube Dislike et DeArrow intégrés (chacun désactivable).
+- **Correcteur LanguageTool** (facultatif, désactivé par défaut) : une fois activé, le texte tapé dans les champs est envoyé à languagetool.org (jamais en navigation privée ni dans les mots de passe). Le correcteur de macOS marche sans lui.
 - **Liste de lecture** hors ligne (⇧⌘D).
 - **Boosts** : ton propre CSS / JS pour n’importe quel site.
 
@@ -292,7 +261,7 @@ Mettre **Héon** (dans Applications) à la corbeille. Les données restent dans 
 
 ## 🇬🇧 In English
 
-**Héon** is a free, fast and calm web browser for Apple Silicon Macs (macOS 14+), inspired by Arc and **native: Swift + WebKit, a 6 MB app**. Vertical tabs, spaces and folders, a ⌘T command bar, a Ctrl+Tab switcher with previews, split view, Peek, reader mode, a site control center, live folders (GitHub, RSS, YouTube), your next meeting in the sidebar, encrypted iCloud sync, optional AI, and a built-in ad, tracker and cookie-banner blocker. New: built-in SponsorBlock, Return YouTube Dislike and DeArrow for YouTube, a LanguageTool spelling and grammar checker, address and payment-card autofill (Touch ID, HTTPS only), an offline reading list, Save Page As PDF/image/web archive (⇧⌘S), .mov playback on Google Drive, ⇧⌘T that survives restarts, page QR codes, per-site notes and mute. No account, no telemetry. Imports your Arc spaces, and data from Chrome, Brave, Edge or Safari. Interface in English or French.
+**Héon** is a free, fast and calm web browser for Apple Silicon Macs (macOS 14+), inspired by Arc and **native: Swift + WebKit, a 6 MB app**. Vertical tabs, spaces and folders, a ⌘T command bar, a Ctrl+Tab switcher with previews, split view, Peek, reader mode, a site control center, live folders (GitHub, RSS, YouTube), your next meeting in the sidebar, encrypted iCloud sync, optional AI, and a built-in ad, tracker and cookie-banner blocker. New: built-in SponsorBlock, Return YouTube Dislike and DeArrow for YouTube, an optional LanguageTool spelling and grammar checker (off by default), address and payment-card autofill (Touch ID, HTTPS only), an offline reading list, Save Page As PDF/image/web archive (⇧⌘S), .mov playback on Google Drive, ⇧⌘T that survives restarts, page QR codes, per-site notes and mute. No account, no telemetry. Imports your Arc spaces, and data from Chrome, Brave, Edge or Safari. Interface in English or French.
 
 **[Download for Mac](https://github.com/Andre27aj/heon-versions/releases/latest/download/Heon-arm64.dmg)**, drag Héon into Applications, then on first launch allow it in *System Settings → Privacy & Security → Open Anyway* (the app is not notarized yet). Updates are automatic and signed.
 
@@ -300,5 +269,5 @@ Mettre **Héon** (dans Applications) à la corbeille. Les données restent dans 
 <br>
 <img src="assets/icon.png" width="64" alt="">
 <br>
-<sub>Ce dépôt contient les installeurs de Héon et ce mode d’emploi.</sub>
+<sub>Ce dépôt contient les installeurs de Héon et ce mode d’emploi. Code source : <a href="https://github.com/Andre27aj/Heon">Andre27aj/Heon</a> · licence <a href="LICENSE">MIT</a> · <a href="CHANGELOG.md">journal des versions</a></sub>
 </div>

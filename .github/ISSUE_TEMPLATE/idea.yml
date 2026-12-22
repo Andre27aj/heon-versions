@@ -1,0 +1,15 @@
+name: Idée · Idea
+description: Proposer une amélioration · Suggest an improvement
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Quel problème ça réglerait ? · What problem would it solve?
+      description: Décris la situation, pas seulement la fonction. · Describe the situation, not only the feature.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Ce que tu voudrais · What you'd like

@@ -2,6 +2,14 @@
 
 Toutes les versions de Héon, de la plus récente à la plus ancienne. Le détail de chaque version est aussi sur la page [Releases](https://github.com/Andre27aj/heon-versions/releases).
 
+## Prochaine version (pas encore publiée)
+
+- **Extensions perso** : écris tes propres extensions (sites + CSS + JS), à la main ou avec l’IA (« Créer avec l’IA », « Corriger avec l’IA »). Chacune tourne à part, seulement sur ses sites, sans accès aux mots de passe, cartes, adresses ni fichiers, et jamais en navigation privée. Une extension nouvelle, modifiée ou importée arrive en pause : tu vois son code et tu l’actives toi-même. Export et import en .zip.
+- **Claude Desktop** (facultatif, coupé par défaut) : Claude peut voir tes onglets, ouvrir une page, lire une page avec ton accord (site par site) et écrire des extensions perso, toujours en pause. Jamais les onglets privés, mots de passe, cartes, adresses ni cookies.
+- **Catalogue** : les extras (DeArrow, Return YouTube Dislike, YouTube sans miniatures ni Shorts, .mov sur Google Drive, aperçu des liens, LanguageTool…) sont rangés dans un catalogue, avec leurs sites et les services qu’ils contactent. Sur une installation neuve, rien du catalogue ne tourne tant que tu ne l’ajoutes pas ; une mise à jour garde ce que tu utilisais.
+- **LanguageTool désactivé par défaut** : il envoyait le texte tapé à languagetool.org. Si tu l’utilisais, Héon te prévient une fois et te laisse le réactiver.
+- Interface entièrement traduite en anglais.
+
 ## 1.0.61 — 2026-12-21
 
 Copier le lien (⇧⌘C ou clic droit sur un onglet) donne maintenant une adresse propre, sans les paramètres de pistage (utm, fbclid, si=…). Clic droit sur un onglet : « Fermer les onglets de ce site » ferme d'un coup tous les onglets du jour du même site (Rouvrir possible pendant 5 s).

@@ -1,273 +1,159 @@
 <div align="center">
 
-<img src="assets/hero.jpg" alt="Héon, le navigateur rapide et calme pour Mac" width="100%">
+<sub>**English** · [Français](README.fr.md)</sub>
+
+<img src="assets/hero.jpg" alt="Héon, a fast and calm browser for Mac" width="100%">
+
+**A calm, native browser for Mac, with vertical tabs and spaces, and extensions you write with Claude.**<br>
+Free. No ads. No account. No telemetry.
 
 <br>
 
-**Onglets verticaux, espaces, barre de commande. Natif macOS, 6 Mo.**<br>
-Gratuit. Sans pub. Sans compte. Sans pistage.
+<a href="https://github.com/Andre27aj/heon-versions/releases/latest/download/Heon-arm64.dmg"><img src="https://img.shields.io/badge/Download_for_Mac-8B5CF6?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac" height="46"></a>
 
 <br>
 
-<a href="https://github.com/Andre27aj/heon-versions/releases/latest/download/Heon-arm64.dmg"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger_pour_Mac-8B5CF6?style=for-the-badge&logo=apple&logoColor=white" alt="Télécharger pour Mac" height="46"></a>
+<a href="https://github.com/Andre27aj/heon-versions/releases/latest"><img src="https://img.shields.io/github/v/release/Andre27aj/heon-versions?label=version&color=c47cff" alt="Latest version"></a>
+<img src="https://img.shields.io/badge/macOS_14+-Apple_silicon-a99cff" alt="macOS 14+, Apple silicon">
+<img src="https://img.shields.io/badge/price-free-f58fb6" alt="Free">
+<img src="https://img.shields.io/badge/native-Swift_%2B_WebKit-ff8fb1" alt="Native: Swift + WebKit">
 
-<br>
-
-<a href="https://github.com/Andre27aj/heon-versions/releases/latest"><img src="https://img.shields.io/github/v/release/Andre27aj/heon-versions?label=version&color=c47cff" alt="Dernière version"></a>
-<img src="https://img.shields.io/badge/macOS-puce_Apple_(M1→M4)-a99cff" alt="macOS, puce Apple">
-<img src="https://img.shields.io/badge/prix-gratuit-f58fb6" alt="Gratuit">
-<img src="https://img.shields.io/badge/natif-Swift_%2B_WebKit-ff8fb1" alt="Natif : Swift + WebKit">
-
-<sub>Mac avec puce Apple · macOS 14 ou plus récent · mises à jour automatiques et signées · <a href="#-in-english">English below</a></sub>
+<sub>Apple silicon Macs (M1 and later) · macOS 14 or later · automatic, signed updates</sub>
 
 </div>
 
 ---
 
-## ✨ Pourquoi Héon
+## Coming from Arc?
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Héon imports your **spaces, pinned tabs, folders and favorites** from Arc. Until you have done it, ⌘T suggests **Import from Arc**; it is also in the File menu (Import › From Arc…).
 
-### ⚡ Natif et léger
-Écrit en **Swift**, avec le moteur de Safari (WebKit) : **6 Mo** au lieu de 250, démarrage instantané, moins de mémoire, plus d’autonomie sur portable. Les onglets endormis se réveillent en un clin d’œil.
+> **Import before you uninstall Arc.** Héon reads Arc's own sidebar file (`~/Library/Application Support/Arc/StorableSidebar.json`). If you delete Arc and its data first, there is nothing left to import. After a successful import, Héon keeps a copy of that file in its own data folder.
 
-</td>
-<td width="50%" valign="top">
+Bookmarks, history and passwords from **Chrome, Brave, Edge, Vivaldi and Arc**, and bookmarks and history from **Safari**, can be imported too (File › Import › From another browser).
 
-### 🧘 Calme
-Onglets **verticaux**, rangés en **espaces** (Perso, Travail…) et en dossiers. Les onglets du jour s’archivent seuls après 12 h : plus jamais 80 onglets ouverts.
+## What makes it different
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+1. **Write your own extensions with Claude.** Describe what you want ("hide the comments on this site", "make the background green on example.com") and the AI writes the CSS and JavaScript. Use the AI you set up in Héon (Addons & Security › Custom extensions › Create with AI), or connect **Claude Desktop**, which can create and fix extensions for you. A new or changed extension always arrives **paused**: you see its sites and code, and you turn it on yourself. Each one runs on its own, only on the sites it declares, with no access to your passwords, cards, addresses or files, and never in private browsing.
+2. **A small catalog instead of a pile of switches.** The built-in extras (DeArrow, Return YouTube Dislike, YouTube without thumbnails or Shorts, .mov playback on Google Drive, link preview, the LanguageTool checker…) are listed in a catalog with the sites they touch and the services they contact. Nothing from the catalog runs until you add it.
+3. **Vertical tabs, spaces and ⌘T.** Spaces with their own pinned tabs and folders, today's tabs that archive themselves after 12 hours, a command bar that finds a tab, a page from your history or an action, and a Ctrl+Tab switcher with previews. If the address you type is already open, ⌘T takes you to that tab.
+4. **Private by default.** A built-in ad, tracker and cookie-banner blocker, HTTPS only, tracking parameters removed from links (and from links you copy), phishing protection. No account and no statistics: nothing is sent to the developer.
+5. **Native and light.** Swift and WebKit (Safari's engine): a 4 MB download, quick to start, easy on memory and battery.
 
-### 🛡️ Privé
-**Bloqueur de pubs, de traqueurs et de bandeaux de cookies** intégré au moteur, HTTPS partout, liens nettoyés. Pas de compte, pas de statistiques : rien n’est envoyé au développeur.
+## What doesn't work yet
 
-</td>
-<td valign="top">
+- **Passkeys**: use your password instead ("Try another method" on the site).
+- **Intel Macs** and **Windows**: not supported for now.
+- **Web extensions** (the WebExtension format used by most Chrome extensions) need **macOS 15.4** or later. Custom extensions written in Héon work on macOS 14.
+- Héon is **not notarized by Apple yet**, so macOS asks for confirmation the first time (see *Install*).
 
-### ⌨️ Tout au clavier
-**⌘T** pour tout trouver (onglets, historique, actions), **Ctrl+Tab** pour passer d’un onglet à l’autre avec aperçus, **⌘ clic** pour ouvrir en arrière-plan.
+## Privacy: what leaves your Mac
 
-</td>
-</tr>
-</table>
+Nothing is ever sent to the developer. Here is every outside service Héon talks to.
 
-> **Tu viens d’Arc ?** Au premier lancement, Héon importe tes espaces, tes onglets épinglés et tes favoris. Chrome, Brave, Edge et Safari aussi.
+**On a fresh install, without you doing anything:**
 
-## 📸 En images
+| Service | What it receives | When |
+| --- | --- | --- |
+| Google (`www.google.com/s2/favicons`) | The domain names of the sites in your tabs, to show their icons | When a tab needs an icon |
+| Your search engine (Google by default) | What you type in ⌘T, without cookies | While you type (suggestions can be turned off; never in a private space) |
+| `easylist.to`, `filters.adtidy.org`, `secure.fanboy.co.nz` | Nothing personal: the blocker lists are downloaded | When the lists are updated |
+| `malware-filter.gitlab.io` | Nothing personal: the phishing list is downloaded | Every 2 days |
+| GitHub (`api.github.com`) | Nothing personal | Update check |
+| `api.frankfurter.app` | Nothing personal | Currency rates for ⌘T, at most once every 20 hours |
+| SponsorBlock (`sponsor.ajay.app`) | The first 4 characters of a hash of the YouTube video ID (not the ID itself) | When you watch a YouTube video |
+| Have I Been Pwned (`api.pwnedpasswords.com`) | The first 5 characters of the SHA-1 hash of a password, never the password | When a password is saved or checked |
 
-<div align="center">
+**Only if you turn it on or use it:**
 
-**La barre de commande** : un onglet, une page de l’historique, une recherche, une action : tout part de ⌘T.
+- **Catalog extras**: DeArrow and Return YouTube Dislike (the YouTube video ID), Google Drive .mov playback (`drive.usercontent.google.com`), LanguageTool (the text you type in fields, sent to `languagetool.org`).
+- **AI** (off by default): the AI you choose. A model on your Mac (Ollama or LM Studio), OpenRouter, Codex (ChatGPT), or your Anthropic API key.
+- **Claude Desktop** (off by default): see below.
+- **Others**: "Search for me" (DuckDuckGo), Duck e-mail addresses, live folders with a GitHub token, installing an extension from the Chrome Web Store, translating a page with Google, encrypted iCloud sync, your calendar feed.
 
-<img src="assets/command.jpg" alt="Barre de commande de Héon" width="90%">
+## What Claude can see
 
-<br><br>
+Only if you turn on Settings › AI › Claude Desktop (off by default; while it is off, nothing listens). Claude Desktop then reaches Héon through a local connection on your Mac. There is no network port.
 
-**Ctrl+Tab** : tes onglets récents avec un aperçu, comme ⌘Tab sur macOS.
+- **It can**: list your tabs (title, address, space), open a web address in a new tab, read the text of a page (Héon asks you the first time for each site, and you can remove a site later), and list, read, create and update your custom extensions.
+- **It can't**: see private tabs; read passwords, cards, addresses or cookies; run its own JavaScript in your pages; or turn an extension on. Everything it writes arrives paused, and you turn it on yourself.
+- Page text is passed to Claude marked as untrusted web content.
+- Héon never signs in to a Claude.ai account. Claude Desktop calls Héon, not the other way around.
 
-<img src="assets/switcher.jpg" alt="Sélecteur d’onglets Ctrl+Tab avec aperçus" width="90%">
+## Install
 
-<br><br>
+1. **[Download Héon](https://github.com/Andre27aj/heon-versions/releases/latest/download/Heon-arm64.dmg)** (Apple silicon Mac: M1, M2, M3, M4…).
+2. Open the `.dmg` and drag **Héon** into **Applications**.
+3. **First launch**: Héon isn't notarized by Apple yet, so macOS asks for confirmation once.
+   - Open Héon (macOS shows a warning), then go to **System Settings › Privacy & Security** and, at the bottom, click **"Open Anyway"**.
+   - Or, in Terminal: `xattr -dr com.apple.quarantine /Applications/Heon.app`
 
-**Split view** : deux pages côte à côte (⌃⇧=, ou glisser un onglet sur un autre), séparation réglable à la souris.
-
-<img src="assets/split.jpg" alt="Deux pages côte à côte" width="90%">
-
-<br><br>
-
-**Mode lecture** (⌥⌘R) : juste le texte et les images, en clair, sépia ou nuit.
-
-<img src="assets/reader.jpg" alt="Mode lecture" width="90%">
-
-</div>
-
-## 📦 Installer
-
-1. **[Télécharger Héon](https://github.com/Andre27aj/heon-versions/releases/latest/download/Heon-arm64.dmg)** (Mac avec puce Apple : M1, M2, M3, M4…).
-2. Ouvrir le `.dmg` et glisser **Héon** dans **Applications**.
-3. **Premier lancement** : Héon n’est pas encore notarié par Apple, macOS demande donc une confirmation la première fois.
-   - Ouvrir Héon (macOS affiche un avertissement), puis **Réglages Système → Confidentialité et sécurité**, tout en bas : **« Ouvrir quand même »**.
-   - Ou, dans le Terminal : `xattr -dr com.apple.quarantine /Applications/Heon.app`
-
-C’est tout : ensuite, Héon se met à jour **tout seul**. Quand une version sort, une notification te propose de redémarrer, et tu retrouves tes onglets.
-
-## 🧰 Tout ce qu’il sait faire
-
-<details open>
-<summary><b>🆕 Nouveau (1.0.41 → 1.0.61)</b></summary>
-
-- **⌘T va sur l’onglet déjà ouvert** au lieu d’en ouvrir un deuxième, aussi pour un simple domaine (`youtube.com`) (1.0.60).
-- **Copier le lien sans pistage** (⇧⌘C) et **« Fermer les onglets de ce site »** dans le clic droit d’un onglet (1.0.61).
-- **Caméra au choix** pour les sites (Réglages › Général › Caméra), au lieu de la première de la liste (1.0.58–1.0.59).
-- **Clic droit mieux rangé** et **⌘+clic plus fiable** sur les cartes, boutons et applis web (1.0.54) ; boutons latéraux de la souris pour page précédente / suivante (1.0.52).
-- **Mémoire maîtrisée** : un onglet caché très gourmand s’endort, et un gestionnaire de tâches (⇧⎋) montre ce que prend chaque page (1.0.52). Mise à jour des listes du bloqueur bien plus légère (1.0.51).
-- **Son par site** (jusqu’à 400 %, voix plus claire, basses), **onglets de pub bloqués**, **Temps d’écran** par site avec limites, adresses e-mail privées **@duck.com** (1.0.43).
-- **Image dans l’image** de nouveau partout (1.0.42) ; plein écran qui garde les sous-titres des lecteurs vidéo (1.0.48).
-- **Jeux à la souris** : le verrouillage du pointeur est accordé (Échap le rend) (1.0.57).
-
-Le détail de chaque version, depuis la toute première, est dans le **[journal des versions](CHANGELOG.md)**.
-
-</details>
+After that, Héon **updates itself**. Each update is signed, and Héon checks the signature before installing it.
 
 <details>
-<summary><b>Onglets et organisation</b></summary>
+<summary><b>Keyboard shortcuts</b></summary>
 
-- **Espaces** avec leur couleur, leurs onglets épinglés et leurs dossiers ; **favoris** partagés en haut de la barre latérale.
-- **Onglets du jour** archivés automatiquement après 12 h d’inactivité (retrouvables dans l’archive, ⌘Y).
-- **Ctrl+Tab** : sélecteur avec aperçus, du plus récent au plus ancien.
-- **⌘ clic** ou clic molette : nouvel onglet en arrière-plan, même sur les sites qui gèrent leurs liens en JavaScript. Ses vidéos attendent que tu ailles sur l’onglet.
-- **Peek** (⇧ clic sur un lien) : la page s’ouvre par-dessus, sans créer d’onglet.
-- **Split view**, plusieurs fenêtres, **groupes d’onglets**, onglets **renommés** (double-clic) et titres rendus propres automatiquement.
-- **Little Héon** : un lien cliqué dans une autre app s’ouvre dans une petite fenêtre ; règles « tel site → tel espace ».
-
-</details>
-
-<details>
-<summary><b>Nouveau dans la version native (1.0)</b></summary>
-
-- **Centre de contrôle du site** (à gauche de l’adresse) : bloqueur, mode sombre, zoom, Boost, permissions, capture, partage.
-- **Dossiers vivants** : tes pull requests GitHub, un flux RSS ou une chaîne YouTube qui se remplissent tout seuls.
-- **Agenda en direct** : ta prochaine réunion en bas de la barre latérale, avec « Rejoindre ».
-- **Synchro iCloud chiffrée** entre tes Macs, **Bibliothèque** (archive, historique, captures, téléchargements), **lueur de chargement**, thème qui suit macOS.
-- **IA facultative** (un modèle sur ton Mac par défaut, ou ton compte OpenRouter, ton abonnement ChatGPT via Codex, ta clé Anthropic) : ranger et renommer les onglets, résumer une page. Rien n’est envoyé sans ton accord.
-- **AppleScript**, liens `heon://` et commande `heon` pour Raccourcis, Raycast ou le Terminal.
-- Interface en **français ou en anglais**.
-
-</details>
-
-<details>
-<summary><b>Vitesse</b></summary>
-
-- App native de 6 Mo : démarrage instantané, peu de mémoire.
-- Complétion de l’adresse pendant la frappe.
-- Les onglets endormis commencent à charger quand tu les survoles ; les onglets inactifs s’endorment (jamais ta musique ni tes messageries).
-
-</details>
-
-<details>
-<summary><b>Lecture et vidéo</b></summary>
-
-- **Mode lecture** (⌥⌘R) : taille du texte, police, thèmes clair / sépia / gris / nuit, temps de lecture.
-- **Vitesse des vidéos** sur chaque vidéo (touches S / D / R), **image dans l’image automatique** quand tu changes d’onglet.
-- **YouTube** sans miniatures ni Shorts (optionnel), **traduction** de page (⌥⌘T), lecteur **PDF**, **impression**, **enregistrement** de la page (⇧⌘S).
-- **Google Drive** : les vidéos .mov se lisent directement, sans attendre Drive.
-- **YouTube** : SponsorBlock, Return YouTube Dislike et DeArrow intégrés (chacun désactivable).
-- **Correcteur LanguageTool** (facultatif, désactivé par défaut) : une fois activé, le texte tapé dans les champs est envoyé à languagetool.org (jamais en navigation privée ni dans les mots de passe). Le correcteur de macOS marche sans lui.
-- **Liste de lecture** hors ligne (⇧⌘D).
-- **Boosts** : ton propre CSS / JS pour n’importe quel site.
-
-</details>
-
-<details>
-<summary><b>Mots de passe, adresses et cartes</b></summary>
-
-- Enregistrement et remplissage automatiques, chiffrés dans le trousseau macOS ; **Touch ID** pour les afficher.
-- **Mots de passe forts** proposés à l’inscription, enregistrés tout seuls.
-- Import / export avec l’app **Mots de passe** d’Apple (donc ton iPhone) et en CSV depuis les autres navigateurs.
-- **Adresses** et **cartes bancaires** proposées dans les formulaires, enregistrées quand tu en tapes une nouvelle (Héon › Adresses et cartes…). Cartes : numéro chiffré, Touch ID à chaque remplissage, HTTPS seulement, cryptogramme jamais gardé.
-
-</details>
-
-<details>
-<summary><b>Vie privée et sécurité</b></summary>
-
-- **Bloqueur de publicités, de traqueurs et de bandeaux de cookies** (listes au choix, dont la liste française), désactivable site par site.
-- HTTPS uniquement, paramètres de pistage retirés des liens, protection contre l’hameçonnage et les sites malveillants.
-- **Fenêtre privée** (⇧⌘N), **espace privé** (⇧⌘P), **profil séparé** par espace (comptes et cookies à part).
-- Chaque page tourne isolée (bac à sable de WebKit) ; caméra, micro… sont demandés site par site.
-- Moteur **WebKit** (celui de Safari), mis à jour avec macOS.
-- **Synchro iCloud chiffrée** entre tes Macs (phrase secrète, personne d’autre ne peut lire).
-- Tout se règle dans **Addons et sécurité** (⇧⌘A).
-
-</details>
-
-<details>
-<summary><b>Raccourcis clavier</b></summary>
-
-| Raccourci | Action |
+| Shortcut | Action |
 | --- | --- |
-| ⌘T | Barre de commande / nouvel onglet |
-| ⌘L | Modifier l’adresse |
-| Ctrl+Tab | Sélecteur d’onglets avec aperçus |
-| ⌘ clic · ⇧⌘ clic | Ouvrir le lien en arrière-plan · et y aller |
-| ⇧ clic | Ouvrir le lien dans Peek |
-| ⌘N / ⇧⌘N | Nouvelle fenêtre / fenêtre privée |
-| ⌘W / ⇧⌘T | Fermer / rouvrir un onglet (même après un redémarrage) |
-| ⇧⌘] / ⇧⌘[ | Onglet suivant / précédent |
-| ⌘D | Épingler / désépingler |
-| ⌘S | Afficher / masquer la barre latérale |
+| ⌘T | Command bar / new tab |
+| ⌘L | Edit the address |
+| Ctrl+Tab | Tab switcher with previews |
+| ⌘-click · ⇧⌘-click | Open a link in the background · and go to it |
+| ⇧-click | Open a link in Peek |
+| ⌘N / ⇧⌘N | New window / private window |
+| ⌘W / ⇧⌘T | Close / reopen a tab (even after a restart) |
+| ⇧⌘] / ⇧⌘[ | Next / previous tab |
+| ⌘D | Pin / unpin |
+| ⌘S | Show / hide the sidebar |
 | ⌃⇧= | Split view |
-| ⌥⌘R | Mode lecture |
-| ⌥⌘T | Traduire la page |
-| ⌥⌘P | Mots de passe |
-| ⌥⌘L | Téléchargements |
-| ⇧⌘A | Addons et sécurité |
-| ⌘F, ⌘G / ⇧⌘G, ⌘E | Rechercher dans la page, résultat suivant / précédent, chercher la sélection |
+| ⌥⌘R | Reader mode |
+| ⌥⌘T | Translate the page |
+| ⌥⌘P | Passwords |
+| ⌥⌘L | Downloads |
+| ⇧⌘A | Addons & Security |
+| ⇧⌘C | Copy the link (without tracking parameters) |
+| ⌘F, ⌘G / ⇧⌘G, ⌘E | Find in page, next / previous result, find selection |
 | ⌘±, ⌘0 | Zoom |
-| ⇧⌘S | Enregistrer la page (PDF, image, archive web…) |
-| ⇧⌘O | Ouvrir un fichier |
-| ⇧⌘D / ⌥⌘Y | Ajouter à la liste de lecture / l’ouvrir |
-| ⌃M | Couper le son de l’onglet |
-| ⌘. | Arrêter le chargement |
-| ⌥⌘U | Code source de la page |
+| ⇧⌘S | Save the page (PDF, image, web archive…) |
+| ⇧⌘D / ⌥⌘Y | Add to the reading list / open it |
+| ⌃M | Mute the tab |
 
 </details>
 
-## ❓ Questions
+## FAQ
 
 <details>
-<summary><b>C’est vraiment gratuit ?</b></summary>
+<summary><b>Is it really free?</b></summary>
 
-Oui. Pas d’abonnement, pas de pub, pas de compte, pas de données revendues : Héon n’envoie rien au développeur.
+Yes. No subscription, no ads, no account, no data sold. Héon sends nothing to the developer.
 
 </details>
 
 <details>
-<summary><b>Pourquoi macOS affiche un avertissement au premier lancement ?</b></summary>
+<summary><b>Why does macOS show a warning the first time?</b></summary>
 
-Héon n’est pas encore notarié par Apple. Chaque mise à jour est en revanche **signée** : Héon vérifie la signature avant de l’installer et refuse toute version qui ne vient pas du développeur.
-
-</details>
-
-<details>
-<summary><b>Et sur un Mac Intel ? Sur Windows ?</b></summary>
-
-Pas pour l’instant : Héon est fait pour les Mac avec puce Apple.
+Héon isn't notarized by Apple yet. Every update, though, is **signed**: Héon checks the signature before installing and refuses any version that doesn't come from the developer.
 
 </details>
 
 <details>
-<summary><b>Ce qui ne marche pas encore</b></summary>
+<summary><b>Is a custom extension safe?</b></summary>
 
-- Clés d’accès (passkeys) : utiliser le mot de passe (« Essayer une autre méthode »).
-- Extensions : format WebExtension (la plupart des extensions Chrome récentes), macOS 15.4 ou plus récent.
+It can read and change the pages of the sites it declares, and send data from them, like any browser extension. That's why it always arrives paused and shows you its sites and code before you turn it on. An extension that runs on all sites asks for a second confirmation. If its files change on disk after you turned it on, it goes back to paused. It has no access to Héon's passwords, cards, addresses or files, and never runs in private browsing.
 
 </details>
 
 <details>
-<summary><b>Désinstaller</b></summary>
+<summary><b>Where is my data? How do I uninstall?</b></summary>
 
-Mettre **Héon** (dans Applications) à la corbeille. Les données restent dans `~/Library/Application Support/Arco` : supprimer ce dossier pour tout effacer.
+Everything stays on your Mac, in `~/Library/Application Support/Arco` (passwords and cards are in the macOS keychain). To uninstall, move **Héon** from Applications to the Trash; delete that folder to erase everything.
 
 </details>
 
 ---
 
-## 🇬🇧 In English
-
-**Héon** is a free, fast and calm web browser for Apple Silicon Macs (macOS 14+), inspired by Arc and **native: Swift + WebKit, a 6 MB app**. Vertical tabs, spaces and folders, a ⌘T command bar, a Ctrl+Tab switcher with previews, split view, Peek, reader mode, a site control center, live folders (GitHub, RSS, YouTube), your next meeting in the sidebar, encrypted iCloud sync, optional AI, and a built-in ad, tracker and cookie-banner blocker. New: built-in SponsorBlock, Return YouTube Dislike and DeArrow for YouTube, an optional LanguageTool spelling and grammar checker (off by default), address and payment-card autofill (Touch ID, HTTPS only), an offline reading list, Save Page As PDF/image/web archive (⇧⌘S), .mov playback on Google Drive, ⇧⌘T that survives restarts, page QR codes, per-site notes and mute. No account, no telemetry. Imports your Arc spaces, and data from Chrome, Brave, Edge or Safari. Interface in English or French.
-
-**[Download for Mac](https://github.com/Andre27aj/heon-versions/releases/latest/download/Heon-arm64.dmg)**, drag Héon into Applications, then on first launch allow it in *System Settings → Privacy & Security → Open Anyway* (the app is not notarized yet). Updates are automatic and signed.
-
 <div align="center">
-<br>
 <img src="assets/icon.png" width="64" alt="">
 <br>
-<sub>Ce dépôt contient les installeurs de Héon et ce mode d’emploi. Code source : <a href="https://github.com/Andre27aj/Heon">Andre27aj/Heon</a> · licence <a href="LICENSE">MIT</a> · <a href="CHANGELOG.md">journal des versions</a></sub>
+<sub>This repository holds Héon's installers and this guide. Source code: <a href="https://github.com/Andre27aj/Heon">Andre27aj/Heon</a> · <a href="LICENSE">MIT license</a> · <a href="CHANGELOG.md">changelog</a> · Héon is not affiliated with The Browser Company or Arc.</sub>
 </div>

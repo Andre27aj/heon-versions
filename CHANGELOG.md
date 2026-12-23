@@ -2,6 +2,10 @@
 
 Toutes les versions de Héon, de la plus récente à la plus ancienne. Le détail de chaque version est aussi sur la page [Releases](https://github.com/Andre27aj/heon-versions/releases).
 
+## 1.1.1 — 2026-12-23
+
+- Correction d’un plantage : fermer l’aperçu avant impression (⌘P) pendant qu’il préparait les pages pouvait faire quitter Héon.
+
 ## 1.1.0 — 2026-12-23
 
 - **Extensions perso** : écris tes propres extensions (sites + CSS + JS), à la main ou avec l’IA (« Créer avec l’IA », « Corriger avec l’IA »). Chacune tourne à part, seulement sur ses sites, sans accès aux mots de passe, cartes, adresses ni fichiers, et jamais en navigation privée. Une extension nouvelle, modifiée ou importée arrive en pause : tu vois son code et tu l’actives toi-même. Export et import en .zip.

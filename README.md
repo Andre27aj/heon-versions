@@ -57,7 +57,7 @@ Nothing is ever sent to the developer. Here is every outside service Héon talks
 | --- | --- | --- |
 | Google (`www.google.com/s2/favicons`) | The domain names of the sites in your tabs, to show their icons | When a tab needs an icon |
 | Your search engine (Google by default) | What you type in ⌘T, without cookies | While you type (suggestions can be turned off; never in a private space) |
-| `easylist.to`, `filters.adtidy.org`, `secure.fanboy.co.nz` | Nothing personal: the blocker lists are downloaded | When the lists are updated |
+| `easylist.to`, `filters.adtidy.org`, `secure.fanboy.co.nz`, `easylist-downloads.adblockplus.org` (regional lists such as the French one) | Nothing personal: the blocker lists are downloaded | When the lists are updated |
 | `malware-filter.gitlab.io` | Nothing personal: the phishing list is downloaded | Every 2 days |
 | GitHub (`api.github.com`) | Nothing personal | Update check |
 | `api.frankfurter.app` | Nothing personal | Currency rates for ⌘T, at most once every 20 hours |

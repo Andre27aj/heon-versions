@@ -57,7 +57,7 @@ Rien n’est jamais envoyé au développeur. Voici tous les services extérieurs
 | --- | --- | --- |
 | Google (`www.google.com/s2/favicons`) | Les noms de domaine des sites de tes onglets, pour afficher leur icône | Quand un onglet a besoin d’une icône |
 | Ton moteur de recherche (Google par défaut) | Ce que tu tapes dans ⌘T, sans cookie | Pendant la frappe (suggestions désactivables ; jamais dans un espace privé) |
-| `easylist.to`, `filters.adtidy.org`, `secure.fanboy.co.nz` | Rien de personnel : téléchargement des listes du bloqueur | À la mise à jour des listes |
+| `easylist.to`, `filters.adtidy.org`, `secure.fanboy.co.nz`, `easylist-downloads.adblockplus.org` (listes régionales, dont la française) | Rien de personnel : téléchargement des listes du bloqueur | À la mise à jour des listes |
 | `malware-filter.gitlab.io` | Rien de personnel : téléchargement de la liste anti-hameçonnage | Tous les 2 jours |
 | GitHub (`api.github.com`) | Rien de personnel | Recherche de mises à jour |
 | `api.frankfurter.app` | Rien de personnel | Taux de change pour ⌘T, au plus une fois toutes les 20 h |

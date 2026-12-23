@@ -38,7 +38,7 @@ Bookmarks, history and passwords from **Chrome, Brave, Edge, Vivaldi and Arc**, 
 2. **A small catalog instead of a pile of switches.** The built-in extras (DeArrow, Return YouTube Dislike, YouTube without thumbnails or Shorts, .mov playback on Google Drive, link preview, the LanguageTool checker…) are listed in a catalog with the sites they touch and the services they contact. Nothing from the catalog runs until you add it.
 3. **Vertical tabs, spaces and ⌘T.** Spaces with their own pinned tabs and folders, today's tabs that archive themselves after 12 hours, a command bar that finds a tab, a page from your history or an action, and a Ctrl+Tab switcher with previews. If the address you type is already open, ⌘T takes you to that tab.
 4. **Private by default.** A built-in ad, tracker and cookie-banner blocker, HTTPS only, tracking parameters removed from links (and from links you copy), phishing protection. No account and no statistics: nothing is sent to the developer.
-5. **Native and light.** Swift and WebKit (Safari's engine): a 4 MB download, quick to start, easy on memory and battery.
+5. **Native and light.** Swift and WebKit (Safari's engine): a 5 MB download, quick to start, easy on memory and battery.
 
 ## What doesn't work yet
 

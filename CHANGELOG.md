@@ -2,7 +2,7 @@
 
 Toutes les versions de Héon, de la plus récente à la plus ancienne. Le détail de chaque version est aussi sur la page [Releases](https://github.com/Andre27aj/heon-versions/releases).
 
-## Prochaine version (pas encore publiée)
+## 1.1.0 — 2026-12-23
 
 - **Extensions perso** : écris tes propres extensions (sites + CSS + JS), à la main ou avec l’IA (« Créer avec l’IA », « Corriger avec l’IA »). Chacune tourne à part, seulement sur ses sites, sans accès aux mots de passe, cartes, adresses ni fichiers, et jamais en navigation privée. Une extension nouvelle, modifiée ou importée arrive en pause : tu vois son code et tu l’actives toi-même. Export et import en .zip.
 - **Claude Desktop** (facultatif, coupé par défaut) : Claude peut voir tes onglets, ouvrir une page, lire une page avec ton accord (site par site) et écrire des extensions perso, toujours en pause. Jamais les onglets privés, mots de passe, cartes, adresses ni cookies.

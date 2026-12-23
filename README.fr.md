@@ -38,7 +38,7 @@ Les favoris, l’historique et les mots de passe de **Chrome, Brave, Edge, Vival
 2. **Un petit catalogue plutôt qu’une pile d’interrupteurs.** Les extras intégrés (DeArrow, Return YouTube Dislike, YouTube sans miniatures ni Shorts, lecture des .mov sur Google Drive, aperçu des liens, le correcteur LanguageTool…) sont rangés dans un catalogue, avec les sites qu’ils touchent et les services qu’ils contactent. Rien du catalogue ne tourne tant que tu ne l’ajoutes pas.
 3. **Onglets verticaux, espaces et ⌘T.** Des espaces avec leurs onglets épinglés et leurs dossiers, des onglets du jour qui s’archivent seuls après 12 h, une barre de commande qui trouve un onglet, une page de l’historique ou une action, et Ctrl+Tab avec aperçus. Si l’adresse tapée est déjà ouverte, ⌘T va sur cet onglet.
 4. **Privé par défaut.** Bloqueur de pubs, de traqueurs et de bandeaux de cookies intégré, HTTPS uniquement, paramètres de pistage retirés des liens (et des liens que tu copies), protection contre l’hameçonnage. Pas de compte, pas de statistiques : rien n’est envoyé au développeur.
-5. **Natif et léger.** Swift et WebKit (le moteur de Safari) : 4 Mo à télécharger, démarrage rapide, peu de mémoire et de batterie.
+5. **Natif et léger.** Swift et WebKit (le moteur de Safari) : 5 Mo à télécharger, démarrage rapide, peu de mémoire et de batterie.
 
 ## Ce qui ne marche pas encore
 
